@@ -9,6 +9,9 @@ import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
 
 @Entity
 @ToString
@@ -33,5 +36,16 @@ public class Patient {
 
     @CreationTimestamp
     private LocalDateTime createdAt;
+
+    @OneToOne
+    @JoinColumn(name = "patientInsurance_id")
+    private Insurance insurance;
+
+    @OneToMany(mappedBy = "patient")
+    @ToString.Exclude
+   // private List<Appointments> appointments;
+    private Set<Appointments> appointments=new HashSet<>();
+
+
 }
 

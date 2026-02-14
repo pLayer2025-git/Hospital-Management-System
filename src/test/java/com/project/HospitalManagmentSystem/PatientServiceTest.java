@@ -1,22 +1,14 @@
 package com.project.HospitalManagmentSystem;
 
-import com.project.HospitalManagmentSystem.dto.BloodGroupStats;
-import com.project.HospitalManagmentSystem.dto.CPatientInfo;
-import com.project.HospitalManagmentSystem.dto.IPatientInfo;
-import com.project.HospitalManagmentSystem.entity.type.Patient;
-import com.project.HospitalManagmentSystem.repositories.PatientRepository;
+import com.project.HospitalManagmentSystem.service.PatentService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
-import java.util.List;
-
 @SpringBootTest
 public class PatientServiceTest {
     @Autowired
-    private PatientRepository patientRepository;
-
-
+    private PatentService patentService;
     @Test
     void getPatientInfo()
     {
@@ -41,9 +33,12 @@ public class PatientServiceTest {
 //        {
 //            System.out.println(p);
 //        }
-          int numOfRowAffected=patientRepository.updateRows("Modi",1L);
-        System.out.println(numOfRowAffected);
-        System.out.println(patientRepository.findById(1L));
+//          int numOfRowAffected=patientRepository.updateRows("Modi",1L);
+//        System.out.println(numOfRowAffected);
+//        System.out.println(patientRepository.findById(1L));
+
+             patentService.testPatient();
+
     }
 
 

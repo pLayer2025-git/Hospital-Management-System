@@ -38,6 +38,7 @@ public class PatientServiceTest {
 //        System.out.println(patientRepository.findById(1L));
 
              patentService.testPatient();
+//        patentService.deletePatientById(1L);
 
     }
 

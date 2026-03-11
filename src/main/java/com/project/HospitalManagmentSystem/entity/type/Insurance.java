@@ -27,6 +27,6 @@ public class Insurance {
     @CreationTimestamp
     private LocalDateTime createdAt;
      @OneToOne(mappedBy = "insurance")
-     @ToString.Exclude//very imp,it forces insurance table to exclude parent id coloumn in its table
+     @ToString.Exclude//very imp,it forces insurance table to exclude parent while printing
      private Patient patient;//inverse side
 }

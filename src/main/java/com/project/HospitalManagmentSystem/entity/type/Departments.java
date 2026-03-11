@@ -26,5 +26,6 @@ public class Departments {
     private Doctor doctor;
 
     @ManyToMany
+    @ToString.Exclude
     private Set<Doctor> doctors=new HashSet<>();
 }

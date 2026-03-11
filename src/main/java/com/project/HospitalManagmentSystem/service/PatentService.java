@@ -19,4 +19,10 @@ public class PatentService {
         System.out.println(p1+"  "+p2);
         System.out.println(p1==p2);//it will result false when @transactional is not written
     }
+    @Transactional
+    public void deletePatientById(Long id)
+    {
+        Patient patient=patientRepository.findById(id).orElseThrow();
+        patientRepository.deleteById(id);
+    }
 }
